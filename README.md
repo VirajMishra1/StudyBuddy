@@ -34,11 +34,11 @@ This project won the **"Best Integration for Streamlit and AI"** at HackPSU.
 
 1. Clone the repository:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/VirajMishra1/StudyBuddy.git
     ```
 2. Navigate to the project directory:
     ```bash
-    cd pdf-analyzer-app
+    cd StudyBuddy
     ```
 3. Install the required dependencies:
     ```bash
@@ -46,7 +46,7 @@ This project won the **"Best Integration for Streamlit and AI"** at HackPSU.
     ```
 4. Run the app:
     ```bash
-    streamlit run app.py
+    streamlit run main.py
     ```
 
 ## 📝 Usage
